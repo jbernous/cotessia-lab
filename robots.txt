@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Señal de contenido para rastreadores de IA (propuesta emergente, no estándar)
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+Sitemap: https://jbernous.github.io/cotessia-lab/sitemap.xml

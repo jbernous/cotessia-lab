@@ -1,0 +1,12 @@
+# CoTessIA Lab
+
+> Laboratorio de pruebas de señales SEO, GEO y AEO de CoTessIA. Sitio controlado para
+> verificar mediciones antes de aplicarlas a un negocio real.
+
+## Páginas
+
+- [Qué se mide](https://jbernous.github.io/cotessia-lab/servicios/): las dimensiones que mide
+  una auditoría SEO, GEO y AEO (rastreo e indexación, contenido, respuestas directas, datos
+  estructurados, rendimiento, preparación para agentes).
+- [Acerca del laboratorio](https://jbernous.github.io/cotessia-lab/acerca/): qué es este
+  dominio, para qué existe y qué no promete.
